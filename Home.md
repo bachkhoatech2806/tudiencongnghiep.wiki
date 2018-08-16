@@ -13,3 +13,25 @@ Mọi chi tiết, quý khách hàng có thể truy cập vào website :[www.bach
 Địa chỉ : Số 22 Tạ Quang Bửu- Hai Bà Trưng - TP Hà Nội
 
 ![Liên hệ](https://bachkhoa.org/wp-content/uploads/2018/05/982803528.png)
+
+
+[https://stackoverflow.com/users/10081715/bachkhoatech2806?tab=profile]
+
+[https://www.reverbnation.com/bachkhoatech2806](https://www.reverbnation.com/bachkhoatech2806)
+
+[https://www.twitch.tv/bachkhoatech2806](https://www.twitch.tv/bachkhoatech2806)
+[https://jalbum.net/fr/users/bachkhoatech2806#gb](https://jalbum.net/fr/users/bachkhoatech2806#gb)
+
+[https://www.linkedin.com/in/tong-van-hay-574174167/](https://www.linkedin.com/in/tong-van-hay-574174167/)
+
+[https://medium.com/@bachkhoatech2806](https://medium.com/@bachkhoatech2806)
+
+[https://www.facebook.com/Bachkhoahitech.tudonghoacongnghiep.yah.0982803528/](https://www.facebook.com/Bachkhoahitech.tudonghoacongnghiep.yah.0982803528/)
+
+[https://plus.google.com/u/0/116706672973469049696 ](https://plus.google.com/u/0/116706672973469049696 )
+
+[https://sites.google.com/view/bachkhoatech2806a/trang-ch%E1%BB%A7](https://sites.google.com/view/bachkhoatech2806a/trang-ch%E1%BB%A7)
+[https://soundcloud.com/bachkhoa-tech2806](https://soundcloud.com/bachkhoa-tech2806)
+[https://jalbum.net/fr/users/bachkhoatech2806#gb](https://jalbum.net/fr/users/bachkhoatech2806#gb)
+
+![https://bachkhoa.org/wp-content/uploads/2018/07/Giải-quyết-các-vấn-đề-của-khách-hàng-Bachkhoatech2806-company.jpg](https://bachkhoa.org/wp-content/uploads/2018/07/Giải-quyết-các-vấn-đề-của-khách-hàng-Bachkhoatech2806-company.jpg)
